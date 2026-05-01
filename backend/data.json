@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "title": "Bài viết đầu tiên",
+    "content": "Nội dung bài 1",
+    "author": "Admin",
+    "comments": [
+      {
+        "id": 1777625812793,
+        "author": "User",
+        "content": "hay",
+        "createdAt": "2026-05-01T08:56:52.793Z"
+      }
+    ]
+  },
+  {
+    "id": 1777625819306,
+    "title": "few",
+    "content": "abc",
+    "author": "fwe",
+    "createdAt": "2026-05-01T08:56:59.306Z"
+  }
+]
